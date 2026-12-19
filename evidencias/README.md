@@ -38,14 +38,18 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 - [x] `03-06-compile-tras-ediciones.png` + `logs/03-compile-2.txt` — BUILD SUCCESS tras mis cambios
 - [ ] `03-07-prueba-manual.png` (opcional) — `curl`/Postman a `POST /api/tasks` con 201 y 400
 
-## 04-tests-refinamiento — Interacción 4
+## 04-tests-refinamiento — Interacción 4 ✅
 - [x] `04-01-prompt.md`
 - [x] `04-02-tests-generados-01..11.png` — respuesta de la IA con los tests (commit 4d8f398 sin editar)
 - [x] `logs/04-test-run-1.txt` — primera ejecución: 31 tests, 0 fallos (+ warning de Mockito)
 - [x] `04-03-mvn-test-1.png` — resumen "Tests run: 31, Failures: 0" de la primera ejecución
 - [x] `04-04-analisis-salida-01..07.png` — mi mensaje con la salida pegada + análisis de la IA (stack trace esperado, warning Mockito, propuesta M1/M2)
-- [ ] `04-05-fix-diff.png` — el cambio aplicado
-- [ ] `04-06-mvn-test-final.png` + `logs/04-test-run-final.txt` — re-ejecución final
+- [x] `04-05-fallo-m2.png` — prueba M2: revertí a mano mi corrección (fromCurrentRequest) → 1 fallo real en `location_ignoresQueryParameters` (Location = ...?x=1)
+- [x] `04-06-mvn-test-final.png` + `logs/04-test-run-final.txt` — restauré fromCurrentRequestUri → 31/31 BUILD SUCCESS
+- Nota: el log de texto del fallo M2 se sobrescribió con la corrida final (mismo nombre de archivo). La salida completa del fallo quedó en la captura 04-05 y en el chat (`04-07-analisis-m2-XX.png`).
+- [x] `04-07-analisis-m2-01..04.png` — análisis de la IA del fallo M2
+- **Decisión (Mockito):** el warning "Mockito is currently self-attaching…" se deja **documentado como advertencia conocida**, sin cambiar el `pom.xml`. No afecta los resultados (31/31 pasan); solo importará al migrar a un JDK futuro que bloquee la carga dinámica de agentes. Solución si se necesita: registrar Mockito como `-javaagent` en la configuración de Surefire (doc oficial de Mockito), sin dependencias nuevas.
+- **Lecciones de proceso:** usar un nombre de log distinto por ejecución; usar `mvn clean test` en corridas de evidencia.
 
 Comando para guardar log sin editar:
 `mvn clean test 2>&1 | Tee-Object -FilePath logs\04-test-run-1.txt`
