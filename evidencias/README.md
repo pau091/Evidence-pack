@@ -21,12 +21,11 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 - [x] `01-03-mis-decisiones.md` — mis respuestas a las 5 preguntas abiertas
 - [x] `01-04-decisiones-aceptadas-01..04.png` — respuesta de la IA confirmando decisiones (incluye que rechacé su recomendación sobre campos desconocidos)
 
-## 02-evaluacion-critica — Interacción 2
+## 02-evaluacion-critica — Interacción 2 ✅
 - [x] `02-01-prompt.md`
-- [x] `02-02-critica-01..11.png` — revisión crítica (incluye tabla de correcciones C1–C7 al primer diseño)
-- [ ] `02-02-critica-12.png` — falta: las 3 preguntas finales ("Decisions I need you to confirm…") — DTO vs entidad, riesgos de ID/status/timestamp del cliente, enum inválido, casos de prueba
-- [ ] `02-03-correcciones.png` — donde tú corriges o rechazas algo de la IA (muy valioso para "Judgment")
-- [ ] `02-04-decisiones-finales.md` — campos cliente vs servidor
+- [x] `02-02-critica-01..12.png` — revisión crítica: correcciones C1–C7 al primer diseño, DTO vs entidad, riesgos, enum inválido, casos de prueba, 3 preguntas
+- [x] `02-03-mis-decisiones.md` — mis decisiones: C1–C7 condicionadas, NBSP, milisegundos
+- [x] `02-04-decisiones-aceptadas-01..06.png` — resumen C1–C7, decision record D1–D3, baseline consolidado
 
 ## 03-implementacion — Interacción 3
 - [ ] `03-01-prompt.png`
