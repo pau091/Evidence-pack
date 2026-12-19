@@ -10,7 +10,7 @@ public class ClockConfig {
 
     /** UTC system clock; tests replace it with Clock.fixed(...) for deterministic timestamps. */
     @Bean
-    public Clock clock() {
+     Clock clock() {
         return Clock.systemUTC();
     }
 }

@@ -1,0 +1,1 @@
+Generate only the create-task endpoint using a request DTO, response DTO, enum, entity, repository, service, and controller. Use Bean Validation for the title. Set the ID and creation timestamp on the server. Keep the implementation minimal, explain each file, and list assumptions. Do not add libraries beyond the Spring Boot starters needed.

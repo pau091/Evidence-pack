@@ -28,12 +28,13 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 - [x] `02-04-decisiones-aceptadas-01..06.png` — resumen C1–C7, decision record D1–D3, baseline consolidado
 
 ## 03-implementacion — Interacción 3
-- [ ] `03-01-prompt.png`
-- [ ] `03-02-codigo-generado-a.png`… — archivos generados + explicación + supuestos
-- [ ] `03-03-commit-ia.png` — `git log` mostrando el commit "código generado por IA (sin editar)"
+- [x] `03-01-prompt.md`
+- [x] `03-02-codigo-generado-01..06.png` — archivos generados + explicación + supuestos + hallazgo enum numérico
+- [x] `03-05-compile.png` + `logs/03-compile.txt` — BUILD SUCCESS, 10 archivos (código IA sin editar)
+- [ ] `03-03-commit-ia.png` — `git log` mostrando el commit 554dcb7 "Código generado por IA (sin editar)"
 - [ ] `03-04-mis-ediciones.png` — `git diff` con tus cambios y la razón de cada uno
-- [ ] `03-05-compile.png` + `logs/03-compile.txt` — `mvn clean compile`
-- [ ] `03-06-prueba-manual.png` (opcional) — `curl`/Postman a `POST /api/tasks` con 201 y 400
+- [ ] `03-06-compile-tras-ediciones.png` + `logs/03-compile-2.txt` — recompilar después de tus cambios
+- [ ] `03-07-prueba-manual.png` (opcional) — `curl`/Postman a `POST /api/tasks` con 201 y 400
 
 ## 04-tests-refinamiento — Interacción 4
 - [ ] `04-01-prompt.png`
