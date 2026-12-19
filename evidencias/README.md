@@ -39,10 +39,11 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 - [ ] `03-07-prueba-manual.png` (opcional) — `curl`/Postman a `POST /api/tasks` con 201 y 400
 
 ## 04-tests-refinamiento — Interacción 4
-- [ ] `04-01-prompt.png`
-- [ ] `04-02-tests-generados-a.png`… — tests y qué verifica cada uno
-- [ ] `04-03-mvn-test-1.png` + `logs/04-test-run-1.txt` — primera ejecución REAL (aunque falle)
-- [ ] `04-04-fallo-y-analisis.png` — si algo falla: le pegas la salida a la IA y su análisis
+- [x] `04-01-prompt.md`
+- [x] `04-02-tests-generados-01..11.png` — respuesta de la IA con los tests (commit 4d8f398 sin editar)
+- [x] `logs/04-test-run-1.txt` — primera ejecución: 31 tests, 0 fallos (+ warning de Mockito)
+- [x] `04-03-mvn-test-1.png` — resumen "Tests run: 31, Failures: 0" de la primera ejecución
+- [x] `04-04-analisis-salida-01..07.png` — mi mensaje con la salida pegada + análisis de la IA (stack trace esperado, warning Mockito, propuesta M1/M2)
 - [ ] `04-05-fix-diff.png` — el cambio aplicado
 - [ ] `04-06-mvn-test-final.png` + `logs/04-test-run-final.txt` — re-ejecución final
 
