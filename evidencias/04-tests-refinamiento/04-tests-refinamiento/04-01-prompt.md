@@ -1,0 +1,1 @@
+Create unit tests for the service and web-layer tests for the create endpoint. Include valid input, blank title, title exceeding the limit, missing status/default status behavior, invalid enum text, and repository failure. For each test, state what behavior it verifies. Do not claim tests pass; I will run them locally and share the actual output for analysis.

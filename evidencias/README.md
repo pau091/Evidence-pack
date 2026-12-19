@@ -27,15 +27,15 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 - [x] `02-03-mis-decisiones.md` — mis decisiones: C1–C7 condicionadas, NBSP, milisegundos
 - [x] `02-04-decisiones-aceptadas-01..06.png` — resumen C1–C7, decision record D1–D3, baseline consolidado
 
-## 03-implementacion — Interacción 3
+## 03-implementacion — Interacción 3 ✅
 - [x] `03-01-prompt.md`
 - [x] `03-02-codigo-generado-01..06.png` — archivos generados + explicación + supuestos + hallazgo enum numérico
 - [x] `03-05-compile.png` + `logs/03-compile.txt` — BUILD SUCCESS, 10 archivos (código IA sin editar)
 - [x] `03-03-commit-ia.png` — `git log` mostrando el commit 554dcb7 "Código generado por IA (sin editar)"
 - [x] `03-04-mis-ediciones-01.png` — edición de ClockConfig en el editor
 - [x] `logs/03-mis-ediciones.diff` — diff exacto del commit e718559 (solo src/)
-- [ ] `03-04-mis-ediciones-02.png` — captura limpia de `git --no-pager show e718559 -- src`
-- [ ] `03-06-compile-tras-ediciones.png` + `logs/03-compile-2.txt` — recompilar después de tus cambios
+- [x] `03-04-mis-ediciones-02.png` — `git --no-pager show e718559 -- src` (diff limpio de mis cambios)
+- [x] `03-06-compile-tras-ediciones.png` + `logs/03-compile-2.txt` — BUILD SUCCESS tras mis cambios
 - [ ] `03-07-prueba-manual.png` (opcional) — `curl`/Postman a `POST /api/tasks` con 201 y 400
 
 ## 04-tests-refinamiento — Interacción 4
