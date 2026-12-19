@@ -31,8 +31,10 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 - [x] `03-01-prompt.md`
 - [x] `03-02-codigo-generado-01..06.png` — archivos generados + explicación + supuestos + hallazgo enum numérico
 - [x] `03-05-compile.png` + `logs/03-compile.txt` — BUILD SUCCESS, 10 archivos (código IA sin editar)
-- [ ] `03-03-commit-ia.png` — `git log` mostrando el commit 554dcb7 "Código generado por IA (sin editar)"
-- [ ] `03-04-mis-ediciones.png` — `git diff` con tus cambios y la razón de cada uno
+- [x] `03-03-commit-ia.png` — `git log` mostrando el commit 554dcb7 "Código generado por IA (sin editar)"
+- [x] `03-04-mis-ediciones-01.png` — edición de ClockConfig en el editor
+- [x] `logs/03-mis-ediciones.diff` — diff exacto del commit e718559 (solo src/)
+- [ ] `03-04-mis-ediciones-02.png` — captura limpia de `git --no-pager show e718559 -- src`
 - [ ] `03-06-compile-tras-ediciones.png` + `logs/03-compile-2.txt` — recompilar después de tus cambios
 - [ ] `03-07-prueba-manual.png` (opcional) — `curl`/Postman a `POST /api/tasks` con 201 y 400
 

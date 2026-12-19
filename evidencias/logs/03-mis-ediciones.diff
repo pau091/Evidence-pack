@@ -1,0 +1,32 @@
+﻿commit e71855906ef42c20734eec1912e377907a2be95c
+Author: pau091 <paulinavarroensma@gmail.com>
+Date:   Sat Dec 19 00:40:50 2026 -0500
+
+    Revisión humana: Location sin query params, @Bean no público
+
+diff --git a/src/main/java/com/evidence_pack/config/ClockConfig.java b/src/main/java/com/evidence_pack/config/ClockConfig.java
+index 138cedd..1f885a9 100644
+--- a/src/main/java/com/evidence_pack/config/ClockConfig.java
++++ b/src/main/java/com/evidence_pack/config/ClockConfig.java
+@@ -10,7 +10,7 @@ public class ClockConfig {
+ 
+     /** UTC system clock; tests replace it with Clock.fixed(...) for deterministic timestamps. */
+     @Bean
+-    public Clock clock() {
++     Clock clock() {
+         return Clock.systemUTC();
+     }
+ }
+diff --git a/src/main/java/com/evidence_pack/task/TaskController.java b/src/main/java/com/evidence_pack/task/TaskController.java
+index 25cb54d..148f220 100644
+--- a/src/main/java/com/evidence_pack/task/TaskController.java
++++ b/src/main/java/com/evidence_pack/task/TaskController.java
+@@ -23,7 +23,7 @@ public class TaskController {
+     @PostMapping
+     public ResponseEntity<TaskResponse> create(@Valid @RequestBody CreateTaskRequest request) {
+         TaskResponse created = taskService.create(request);
+-        URI location = ServletUriComponentsBuilder.fromCurrentRequest()
++        URI location = ServletUriComponentsBuilder.fromCurrentRequestUri()
+                 .path("/{id}")
+                 .buildAndExpand(created.id())
+                 .toUri();
