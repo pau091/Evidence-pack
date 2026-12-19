@@ -9,20 +9,21 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 
 ---
 
-## 00-setup — Entorno (ya cumplido)
-- [ ] `00-01-versiones.png` — terminal con `java -version` y `mvn -v`
-- [ ] `00-02-pom.png` — pom.xml abierto (dependencias: web, validation, data-jpa, h2, test)
-- [ ] `00-03-build-inicial.png` — `mvn clean compile` con BUILD SUCCESS
-- [x] `logs/00-setup-compile.txt` (ya existe)
+## 00-setup — Entorno ✅
+- [x] `00-01-versiones.png` — terminal con `java -version` y `mvn -v`
+- [x] `00-02-pom-y-build.png` — dependencias del pom + `mvn clean compile` con BUILD SUCCESS
+- [x] `logs/00-setup-compile.txt`
+- Nota: el pom muestra un aviso (soporte OSS de Spring Boot 3.5.x terminó el 2026-06-30). Se mantiene porque el ejercicio pide Boot 3 → anotarlo en el decision log.
 
-## 01-requisitos-diseno — Interacción 1
-- [ ] `01-01-prompt.png` — el prompt 1 enviado (que se vea completo)
-- [ ] `01-02-respuesta-a.png`, `-b`, `-c`… — análisis de requisitos, edge cases, diseño por capas, tradeoffs
-- [ ] `01-03-mis-decisiones.png` (o `.md`) — tu respuesta a las preguntas abiertas: límites de título/descripción, status por defecto, ID Long vs UUID, etc.
+## 01-requisitos-diseno — Interacción 1 ✅
+- [x] `01-01-prompt.md` — texto del prompt 1
+- [x] `01-02-respuesta-01..10.png` — análisis de requisitos, edge cases, diseño por capas, tradeoffs
+- [x] `01-03-mis-decisiones.md` — mis respuestas a las 5 preguntas abiertas
+- [x] `01-04-decisiones-aceptadas-01..04.png` — respuesta de la IA confirmando decisiones (incluye que rechacé su recomendación sobre campos desconocidos)
 
 ## 02-evaluacion-critica — Interacción 2
-- [ ] `02-01-prompt.png`
-- [ ] `02-02-critica-a.png`… — DTO vs entidad, riesgos de ID/status/timestamp del cliente, enum inválido, casos de prueba
+- [ ] `02-01-prompt.md` (o `.png`)
+- [ ] `02-02-critica-01.png`, `-02`… — DTO vs entidad, riesgos de ID/status/timestamp del cliente, enum inválido, casos de prueba
 - [ ] `02-03-correcciones.png` — donde tú corriges o rechazas algo de la IA (muy valioso para "Judgment")
 - [ ] `02-04-decisiones-finales.md` — campos cliente vs servidor
 
