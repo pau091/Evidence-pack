@@ -1,0 +1,1 @@
+Review your proposed design critically. Explain why the API should receive a request DTO instead of a persistence entity. Identify risks if the client can set the ID, status, or creation timestamp. Explain how invalid enum values should be handled. List the validation and error-handling cases that must be tested. Do not assume your first proposal is correct.
