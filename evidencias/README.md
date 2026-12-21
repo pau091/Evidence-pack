@@ -60,9 +60,9 @@ Comando para guardar log sin editar:
 - [x] `05-03-checklist-spring-boot-endpoints.md` — el checklist como archivo reutilizable
 - [x] `05-04-revision-humana.md` — MI revisión: confirmo que el checklist NO autoriza a la IA a hacer merge, deploy, tocar secretos ni producción
 
-## 06-cierre
+## 06-cierre ✅
 - [x] `06-01-validation-table.md` — tabla de la sección 5 del PDF con resultados reales (borrador IA → revisar)
 - [x] `06-02-decision-log.md` — todas mis decisiones, riesgos conocidos (borrador IA → revisar)
 - [x] `06-03-value-note.md` — valor obtenido, solo hechos (borrador IA → revisar)
 - [x] `logs/06-git-log.txt` — historial de commits
-- [ ] `06-04-git-log.png` — captura de `git log --oneline`
+- [x] `06-04-git-log.png` — captura de `git log --oneline`
