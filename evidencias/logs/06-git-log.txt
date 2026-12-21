@@ -1,0 +1,12 @@
+﻿56a8aff 2026-12-18 22:39 first commit
+0deafec 2026-12-18 23:42 feat: :art: EVIDENCIAS
+85497b6 2026-12-18 23:52 feat: :art: decisiones
+2e27a13 2026-12-19 00:02 feat: :art: interaccion2
+7c2463a 2026-12-19 00:12 Evidencia: interacciones 1 y 2
+554dcb7 2026-12-19 00:19 Código generado por IA (sin editar)
+e718559 2026-12-19 00:40 Revisión humana: Location sin query params, @Bean no público
+8375b82 2026-12-19 00:48 Evidencia: cierre interacción 3
+a03b87a 2026-12-19 00:55 Evidencia: mover capturas a 03-implementacion
+4d8f398 2026-12-19 00:56 Tests generados por IA (sin editar)
+f86d006 2026-12-19 01:25 Evidencia: primera ejecución de tests y análisis
+ea4e887 2026-12-19 01:39 Evidencia: cierre interacción 4, Mockito documentado

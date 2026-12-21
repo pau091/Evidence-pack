@@ -54,12 +54,15 @@ Así `git log` / `git diff` es tu evidencia de "Refinement" (antes/después).
 Comando para guardar log sin editar:
 `mvn clean test 2>&1 | Tee-Object -FilePath logs\04-test-run-1.txt`
 
-## 05-checklist-reutilizable — Interacción 5
-- [ ] `05-01-prompt.png`
-- [ ] `05-02-checklist-a.png`…
-- [ ] `05-03-revision-humana.md` — confirma que el checklist NO autoriza a la IA a hacer merge, deploy, tocar secretos ni producción
+## 05-checklist-reutilizable — Interacción 5 ✅
+- [x] `05-01-prompt.md`
+- [x] `05-02-checklist-01..09.png` — respuesta de la IA con el checklist
+- [x] `05-03-checklist-spring-boot-endpoints.md` — el checklist como archivo reutilizable
+- [x] `05-04-revision-humana.md` — MI revisión: confirmo que el checklist NO autoriza a la IA a hacer merge, deploy, tocar secretos ni producción
 
 ## 06-cierre
-- [ ] `06-01-tabla-validacion.md` — tabla de la sección 5 del PDF con resultados reales
-- [ ] `06-02-git-log.png` — `git log --oneline` con todo el historial
-- [ ] `06-03-nota-valor.md` — valor obtenido, solo con hechos (sin métricas inventadas)
+- [x] `06-01-validation-table.md` — tabla de la sección 5 del PDF con resultados reales (borrador IA → revisar)
+- [x] `06-02-decision-log.md` — todas mis decisiones, riesgos conocidos (borrador IA → revisar)
+- [x] `06-03-value-note.md` — valor obtenido, solo hechos (borrador IA → revisar)
+- [x] `logs/06-git-log.txt` — historial de commits
+- [ ] `06-04-git-log.png` — captura de `git log --oneline`

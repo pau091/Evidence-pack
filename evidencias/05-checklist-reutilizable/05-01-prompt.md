@@ -1,0 +1,1 @@
+Turn the accepted process into a reusable checklist for future Spring Boot endpoints. Include requirement clarification, DTO validation, authorization/security review where applicable, error handling, unit/integration tests, dependency review, and human approval. Add stop conditions for unclear requirements, sensitive data, or high-risk actions.
